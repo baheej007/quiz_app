@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 class StartScreen extends StatelessWidget {
-  const StartScreen(this.startQuiz,{super.key});
-  final void Function() startQuiz;
+  const StartScreen(this.tswitch,{super.key});
+  final void Function() tswitch;
   @override
   Widget build(context) {
     return Center(
@@ -23,9 +23,16 @@ class StartScreen extends StatelessWidget {
             style: TextStyle(color: const Color.fromARGB(255, 0, 0, 0),fontSize:20,fontWeight:  FontWeight.bold),
             ),
             const SizedBox(height:40),
-            OutlinedButton.icon(onPressed:startQuiz,style: OutlinedButton.styleFrom(foregroundColor: Colors.white60),icon: Icon(Icons.arrow_right), label: Text('Start Quiz'),)
+            OutlinedButton.icon(onPressed:tswitch,style: OutlinedButton.styleFrom(foregroundColor: Colors.white60),icon: Icon(Icons.arrow_right), label: Text('Start Quiz'),)
 
         ],
+
+
+
+
+
+
+
       ),
     );
   }
